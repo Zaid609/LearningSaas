@@ -1,12 +1,15 @@
+import CompanionCards from '@/components/CompanionCards'
 import { Button } from '@/components/ui/button'
 import React from 'react'
 
 const Page = () => {
   return (
-    <div>
-      <h1 className='text-2xl underline'>Welcome to the Learning SaaS Application</h1>
-      <Button>Lets get started</Button>
-    </div>
+    <main>
+      <h1 className='text-2xl underline'>Popular Companions</h1>
+      <section className='home-section'>
+        <CompanionCards/>
+      </section>
+    </main>
   )
 }
 
